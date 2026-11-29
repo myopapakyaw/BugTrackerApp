@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">WeatherApp</string>
+    <string name="sample_city">Singapore</string>
+    <string name="sample_temp">31.0°C</string>
+    <string name="sample_updated">Updated 2:15 PM</string>
+    <string name="condition_sunny">Sunny</string>
+    <string name="unit_c">°C</string>
+    <string name="unit_f">°F</string>
+    <string name="switch_to_celsius">Switch to Celsius</string>
+    <string name="switch_to_fahrenheit">Switch to Fahrenheit</string>
+</resources>
